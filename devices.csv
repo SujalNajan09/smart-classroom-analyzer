@@ -1,0 +1,13 @@
+Device,Watt,Category,Icon
+Fan,70,Cooling,💨
+AC,1500,Cooling,❄️
+Light,20,Lighting,💡
+LED Light,9,Lighting,💡
+PC,250,Computing,🖥️
+Laptop,65,Computing,💻
+Projector,300,Display,📽️
+Smart Board,150,Display,📺
+Router,15,Networking,📡
+Printer,500,Office,🖨️
+Server,400,Computing,🖧
+CCTV Camera,10,Security,📷
